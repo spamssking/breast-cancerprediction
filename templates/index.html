@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Breast Cancer Prediction</title>
+</head>
+<body>
+
+<h2>Breast Cancer Prediction System</h2>
+<p><i>For educational purposes only</i></p>
+
+<form action="/predict" method="post">
+
+    Radius Mean:<br>
+    <input type="number" step="any" name="radius_mean" required><br><br>
+
+    Texture Mean:<br>
+    <input type="number" step="any" name="texture_mean" required><br><br>
+
+    Perimeter Mean:<br>
+    <input type="number" step="any" name="perimeter_mean" required><br><br>
+
+    Area Mean:<br>
+    <input type="number" step="any" name="area_mean" required><br><br>
+
+    Smoothness Mean:<br>
+    <input type="number" step="any" name="smoothness_mean" required><br><br>
+
+    <button type="submit">Predict</button>
+
+</form>
+
+<h3>{{ prediction_text }}</h3>
+
+</body>
+</html>
